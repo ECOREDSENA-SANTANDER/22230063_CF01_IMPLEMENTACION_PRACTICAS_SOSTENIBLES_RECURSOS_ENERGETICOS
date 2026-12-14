@@ -1,106 +1,532 @@
 @use 'variables' as *
 .banner-principal-decorativo
   &-1
-    animation: float1 2.8s ease-in-out infinite alternate
+    animation: float1 3.0s ease-in-out infinite alternate
     position: absolute
-    top: 68%
-    left: -10%
-    width: 20%
+    top: 30%
+    right: 58%
+    width: 100px
   &-2
     animation: float1 2.5s ease-in-out infinite alternate
     position: absolute
-    top: 30%
+    top: 55%
+    right: 78%
+    width: 100px
+  &-3
+    animation: float1 2.0s ease-in-out infinite alternate
+    position: absolute
+    top: 54%
     right: 10%
-    width: 20%
-
+    width: 100px
 
 @keyframes float1
   0%
     transform: translateY(20px)
-
   100%
     transform: translateY(0px)
-
+  
 .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
   flex: 0 0 auto !important
-  width: 58.33333333% !important
-.banner-principal__img 
-  padding-bottom: 0 !important;
-.banner-principal__row .banner-principal__img 
-    width: 33%;
-    
-.banner-principal p, .banner-principal h1, .banner-principal h2, .banner-principal h3, .banner-principal h4, .banner-principal h5, .banner-principal h6
-  color: $color-sistema-texto !important  
+  width: 53% !important
+  @media screen and (max-width: $bp-max-md)
+    width: 95% !important
 
-.boton *, .boton--sm *,
-.barra-avance__boton--regresar span
-  color: $white !important
-.banner-interno__titulo h1, .banner-interno__titulo h2, 
-.banner-interno__titulo h3, .banner-interno__titulo h4, 
-.banner-interno__titulo h5, .banner-interno__titulo h6
-  color: $color-sistema-texto !important  
+.banner-principal__row .banner-principal__img
+  width: 550px !important
+  @media screen and (max-width: $bp-max-xl)
+    width: 400px !important
 .titulo-principal.color-acento-contenido .titulo-principal__numero span
-  color: $white !important
-figcaption 
-    font-weight: normal !important
-
+  color: white !important   
 .banner-interno__titulo__icono i
-    color: $color-acento-botones !important;
+  color: $color-primario
+figcaption
+  font-weight: normal
 
+.banner-principal
+  @media (max-width: $bp-max-md)
+    .tarjeta
+      background-image: url('../assets/curso/portada/tablet.png') !important
+      background-repeat: no-repeat 
+      background-size: 100% 100%
+      background-position: cover
+    &__info
+      padding-top: 8% !important 
+      padding-right: 5% !important
+  @media (max-width: 767px) 
+    .tarjeta
+      background-image: url('../assets/curso/portada/movil.png') !important
+      background-repeat: no-repeat 
+      background-size: 100% 100%
+      background-position: cover
+    &__info
+      padding-top: 15% !important 
+      padding-right: 5% !important
+.banner-interno__fondo    
+  background-image: url("../assets/curso/portada/portada.png") !important
 
-/**************************************************************/
-/***CUSTOM STYLES***/
-/**************************************************************/
-.p-full-width
-  padding: 3rem 3.5rem!important;
-.bg-full-width
+.img-t
+  width: auto
+  height: auto 
+.img-a
+  display: block
+  margin: auto
+
+.titulo-sexto
+  border-left: 10px solid
+  padding: 6px 0 6px 8px
+  border-left-color: #534EDD !important
+
+.titulo-segundo:after 
+  content: ''
+  display: block
+  height: 4.5px
+  width: 140px
+  border-left: solid 50px
+  border-left-color: #534EDD
+  background-color: #e8e8e8
+
+.bg1
+  background-color: #DAF5EE
+
+.bloque-texto-g.color-acento-contenido 
+  background-color: #FBF35D
+
+.bg2
+  background-color: #36C59D
   background-size: cover
   background-repeat: no-repeat
-  background-position: bottom
-  margin-inline: -3.3rem
-.bg-fondo
-  &-1
-    //background-image: url(../assets/curso/bg/3.svg)
-.bg-color
-  &-1
-    background-color: $color-primario
+  background-position: center
+  border-radius: 20px
+  transition: all 0.3s ease
+  cursor: pointer
+  &:hover 
+    background-color: #DAF5EE
+    transform: translateY(-5px)
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+  .bg3
+    background-color: white
+    width: fit-content
+    margin: 0 auto
+    transition: all 0.3s ease  
+  h4
+    color: black
+    transition: color 0.3s ease
+
+.bg4
+  background-color: #F3F9FF
+
+.bg5
+  background-color: #A9B9F7
+  border-radius: 27px
+  @media only screen and (min-width: 1024px) 
+    height: 600px
+  @media only screen and (max-width: 767px)
+    height: auto
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    height: auto
+  display: flex
+  justify-content: center
+  align-items: center
+
+.acordion__accion__btn--b
+  background-color: #A8ED2F
+  transition: all 0.3s ease-out
+  border: #A8ED2F
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+.acordion__activo
+  background-color: #DAF5EE!important
+  transition: all 0.3s ease-out
+.tarjeta--grey
+  border-radius: 20px
+  background-color: #A3E2D9
+.acordion.press .acordion__activo .acordion__accion__btn--b
+  background-color: #534EDD
+  color: white
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15)
+
+.bg6
+  background-color: #1DB4C9
+
+.bg7
+  background-color: #B8E8F0
+
+.bg8
+  background-color: #505EA3
+  border-radius: 50px
+  width: fit-content
+
+.bg9
+  background-color: #A9B9F7
+  border-radius: 18px
+
+.tit
+  background-color: #A9B9F7
+  border-radius: 50px 60px 20px 50px
+  width: fit-content
+  padding: 8px 20px 8px 75px
+  position: relative
+  display: inline-flex
+  align-items: center
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    padding: 8px 20px 8px 65px
+.tit img
+  width: 63px
+  height: 63px
+  position: absolute
+  top: 50%
+  left: 0px 
+  transform: translateY(-50%)
+  object-fit: contain
+  z-index: 1
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    width: 55px
+    height: 55px
+  @media only screen and (max-width: 767px)
+    width: 55px
+    height: 55px
+
+.fa-star
+  color: #534EDD
+
+.fas.fa-pencil
+  color: #534EDD
+
+.subtitulo
+  margin-bottom: 0px
+  border-left: 8px solid  #534EDD !important
+  padding: 34px 0px 15px 0px
+  border-radius: 50px
+  @media only screen and (max-width: 767px)
+    display: none
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    display: none
+.ssu
+  background-color: #A9B9F7
+  border-radius: 0px 10px 10px 0px
+  width: fit-content
+  @media only screen and (max-width: 767px)
+    border-radius: 15px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 15px
+
+.tarjetaf
+  background: url('../assets/curso/tema1/fondo1.png')
+  background-size: cover
+  background-repeat: no-repeat
+  background-position: center
+  border-radius: 20px
+  overflow: hidden
+  transition: transform 0.3s ease
+.slyder-a__bullets__item 
+  background-color: #505EA3
+  border-color: #505EA3
+.slyder-a__bullets__item--active 
+  background-color: #A8ED2F !important
+  border-color: #A8ED2F !important
+.slyder-a__btn--sigt, .slyder-a__btn--atrs 
+  background-color: #A8ED2F
+  border: 1px solid #A8ED2F
+  opacity: 1
+
+.acordion__accion__btn--a
+  background-color: #A8ED2F
+  box-shadow: 0px 0px 7px 2px rgba(0,0,0,.3)
+.acordion .tarjeta--azull
+  background-color: #A3E2D9
+.acordion__accion__btn--a i, .acordion__accion__btn--b i .activ
+  color: black
+.acordion.activ .acordion__activo .acordion__accion__btn--a
+  background-color: #534EDD
+  i
+    color: white !important
+.activ
+  .acordion__activo 
+    background-color: #CDF0E6!important
+    transition: all 0.3s ease-out
+
+.bg10
+  background-color: #534EDD
+  width: fit-content
+  margin: auto
+.bg11
+  background-color: #A3E2D9
+  border-radius: 20px
+.bg12
+  background-color: #DAF5EE
+  border-radius: 20px
+
+.bg13
+  background-color: #DAF5EE
+  border-radius: 17px
+
+.sob
+  margin-left: -17% 
+  z-index: 2
+  margin-bottom: -4%
+.sobr
+  @media (max-width: 1300px)
+    display: none
+@media (max-width: 1300px)
+  .col-lg-9.pad
+    flex: 0 0 auto
+    width: 100%
+@media only screen and (max-width: 767px)
+  .col-lg-9.com
+    flex: 0 0 auto
+    width: 100%
+@media only screen and (min-width: 768px) and (max-width: 1023px)
+  .col-lg-9.com
+    flex: 0 0 auto
+    width: 100%
+.bg14
+  background-color: #A3E2D9
+  border-radius: 18px 0 0 0
+.bg15
+  background-color: #AAE0D8
+.bg16
+  background-color: #DAF5EE
+  border-radius: 0 0 0 18px
 
 
+.tarjeta-numerada.color-acento-botones .tarjeta-numerada__numero 
+  background-color: #FBF35D
+.tarjeta-numerada.color-acento-botones .tarjeta-numerada__numero div 
+  color: black
+.tarjeta-numerada.color-acento-botones
+  border: solid 4px #FBF35D
+.tarjeta-numerada
+  border: solid 4px
+.tarjeta-numerada.color-acento-contenido .tarjeta-numerada__numero div 
+  color: white
+.tarjeta-numerada.color-secundario .tarjeta-numerada__numero div 
+  color: black
+.tarjeta-numerada.color-primario .tarjeta-numerada__numero div 
+  color: black
+
+.bgt1
+  border-radius: 20px
+  border: solid 3px #1DB4C9
+.bgt2
+  border-radius: 20px
+  border: solid 3px #1CB585
+.bgt3
+  border-radius: 20px
+  border: solid 3px #505EA3
+.bgt4
+  border-radius: 20px
+  border: solid 3px #FBF35D
+
+.fa-angle-right.t1
+  color: #A8ED2F
+
+.pasos-a__linea__esquina__linea 
+    border: 3px solid
+    width: 100%
+    position: relative
+    border-radius: 0px
+.pasos-a.color-primario .pasos-a__circle 
+    background-color: #534EDD
+.pasos-a.color-primario .pasos-a__circle div 
+    color: white
+.pasos-a.color-primario .pasos-a__numero::after
+    border-left-color: #534EDD
+.pasos-a.color-primario .pasos-a__linea .hor-line 
+    border-top-color: #534EDD
+.pasos-a.color-primario .pasos-a__linea__esquina__linea 
+    border-color:#534EDD
+@media only screen and (max-width: 767px)
+  .cel
+    display: none
+@media only screen and (min-width: 768px) and (max-width: 1023px)
+  .cel
+    display: none
+
+.separadort1
+  border-bottom: 1px solid #B0C0D2
+
+.enci
+  position: absolute
+  bottom: -1rem
+  right: 3rem
+  width: 26% 
+  z-index: 2
+@media (max-width: 1300px)
+  .col-lg-8.comi
+    flex: 0 0 auto
+    width: 100%
+.bloque-texto-a.color-acento-contenido:before
+  background-color: #36C59D
+  border-radius: 0px 195px 195px 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 0px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 0px 
+.bloque-texto-a.color-acento-contenido
+  position: relative
+  background-color:#A3E2D9
+  border-radius: 0px 200px 200px 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 0px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 0px 
+
+.bg17
+  background-color: #F3F9FF
+  border-radius: 27px
+
+.bg18
+  background-color: #DAF5EE
+  border-radius: 14px
 
 
+.cont_5_1, .cont_5_1 *
+  position: relative
+.cont_5_1:before
+  content: ''
+  position: absolute
+  width: 125%
+  height: 70%
+  top: 15%
+  bottom: 15%
+  left: -15%
+  background-size: 100% 100%
+.crd_hover_txt
+  position: relative
+  padding: 0 !important
+  overflow: hidden !important
+  border-radius: 0px
+.crd_hover_txt .crd_hover_txt--body
+  position: absolute
+  padding: 1.5rem
+  width: 100%
+  bottom: 0
+  transition: all .5s ease-in-out
+  transform: translateY(calc(100% - 3.85rem))
+.crd_hover_txt:hover .crd_hover_txt--body
+  transition: all .5s ease-in-out
+  transform: translateY(0)
+  background-color: #A9B9F7!important
+  .rot
+    transform: rotate(180deg)
+.crd_hover_txt:hover .crd_hover_txt--body *
+  color: black !important
+.colt
+  background-color: #A8ED2F
+.mtop
+  margin-top: -18px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    margin-top: -25px
+@media (max-width: 767px)
+  .txp
+    font-size: 0.75em !important
+@media (min-width: 768px) and (max-width: 1024px)
+  .txp
+    font-size: 0.85em
 
+.bloque-texto-g.color-primario 
+    background-color: #16998E
 
+.tarjeta--gris.ul 
+  background-color: #Fff
+.fondo2
+  background: url('../assets/curso/tema2/fondo2.png')
+  background-size: 100% 100%
+  background-repeat: no-repeat
+  background-position: cover
+  margin-inline: -3.4rem
+  @media screen and (max-width: 992px)
+    margin-inline: -3rem
+  @media screen and (max-width: 767px)
+    margin-inline: -2.4rem
+    margin-right: -2rem
+    margin-left: -2rem
+    background-size:  100% 100%
 
-/**************************************************************/
-/*Media Queries*/  
-/**************************************************************/
+.linea-tiempo-c__header__btn, .linea-tiempo-c__header__btn--left, .linea-tiempo-c__header__btn--right, .pasos-b__header__btn--left, .pasos-b__header__btn--right
+  border: 2px solid #A8ED2F
+  background-color: #A8ED2F
+.pasos-b__header__item--before .pasos-b__header__item__dot 
+  border-color: #534EDD
+  background-color: #534EDD
 
-//// DESKTOP SMALL 1400--------------------------------------
-@media screen and (max-width: $bp-min-xxl)
-  .mb-cus
-    margin-bottom: 2em  !important 
+.tabla-a thead 
+    border-top: 6px solid #534EDD
+    color: black
+    background-color: #A3E2D9
+    text-align: center
+.tabla-a th
+    border-color: #A3E2D9
+.tabla-a
+  table
+    width: 100%
+    th, td
+      vertical-align: top
+      text-align: left
+      //border: none
+  table th
+    padding: 13px 30px
+    text-align: left
+  table td 
+    padding: 13px 30px
+.tab1
+  th:nth-child(1) 
+    width: 20%
+  th:nth-child(2) 
+    width: 30%
+  th:nth-child(3) 
+    width: 50%
 
-//// TABLET 992--------------------------------------
-@media screen and (max-width: $bp-max-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
-  .col-lg-7.col-xxl-5.ps-4.ps-sm-5.py-4.py-sm-5.banner-principal__info
-    width: 90% !important
+.tab2
+  th:nth-child(1) 
+    width: 22%
+  th:nth-child(2) 
+    width: 36%
+  th:nth-child(3) 
+    width: 42%
 
-  
- 
-  
-//// TABLET MINI 768--------------------------------------
-@media screen and (max-width: $bp-min-md)
-  .mb-cus
-    margin-bottom: 2em  !important  
+.bg19
+  background-color: #DAF5EE
+  border-radius: 23px
 
-  
+.bg20
+  background-color: #A9B9F7
+  border-radius: 23px
 
-//// MOBILE 576--------------------------------------
-@media screen and (max-width: $bp-min-sm)
-  .mb-cus
-    margin-bottom: 2em  !important
+.fa-star.t2
+  color: #FBF35D
 
-  
- 
+.fa-angle-right.t2
+  color: #534EDD
+
+.bloque-texto-g.color-acento-botones 
+  background-color: #66BB2C
+
+.bg21
+  background-color: #1DB4C9
+  border-radius: 18px 0px 0px 18px
+  @media only screen and (max-width: 767px)
+    border-radius: 20px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 18px 0px 0px 18px
+.bg22
+  background-color: #12894A
+  border-radius: 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 20px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 0px 18px 18px 0px
+.bg23
+  background-color: #534EDD
+  border-radius: 0px 18px 18px 0px
+  @media only screen and (max-width: 767px)
+    border-radius: 20px
+  @media only screen and (min-width: 768px) and (max-width: 1023px)
+    border-radius: 20px
+
+.bg24
+  background-color: #D8EECA
+  border-radius: 23px
+
+.bg25
+  background-color: #DAF5EE
+  border-radius: 26px
