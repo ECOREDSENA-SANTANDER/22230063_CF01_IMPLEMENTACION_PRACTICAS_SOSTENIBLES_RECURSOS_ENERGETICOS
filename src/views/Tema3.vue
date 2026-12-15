@@ -27,13 +27,13 @@
       .col-lg-4.col-md-6.ps-lg-0.pe-lg-0.ps-md-0.mb-lg-0.mb-4.mb-md-4
         .bg22.p-lg-5.p-4.h-100
           img.img-t.img-a.mb-4(src='@/assets/curso/tema3/3.svg')
-          h3.mb-4.text-center.text-white Fuentes de respaldo
-          p.mb-0.text-white La generación térmica (carbón, gas y combustibles líquidos) se activa en épocas de sequía para cubrir la demanda. Aunque garantiza seguridad energética, incrementa de manera significativa la huella de carbono del sistema.
+          h3.mb-4.text-center Fuentes de respaldo
+          p.mb-0 La generación térmica (carbón, gas y combustibles líquidos) se activa en épocas de sequía para cubrir la demanda. Aunque garantiza seguridad energética, incrementa de manera significativa la huella de carbono del sistema.
       .col-lg-4.col-md-6.ps-lg-0.ps-md-0.mb-lg-0.mb-4.mb-md-0
         .bg23.p-lg-5.p-4.h-100
           img.img-t.img-a.mb-4(src='@/assets/curso/tema3/4.svg')
-          h3.mb-4.text-center.text-white Transición hacia ERNC
-          p.mb-0.text-white En la última década se ha promovido de manera sostenida la incorporación de energías renovables no convencionales, principalmente solar fotovoltaica y eólica, con el fin de diversificar la matriz y reducir las emisiones asociadas al sector eléctrico.
+          h3.mb-4.text-center Transición hacia ERNC
+          p.mb-0 En la última década se ha promovido de manera sostenida la incorporación de energías renovables no convencionales, principalmente solar fotovoltaica y eólica, con el fin de diversificar la matriz y reducir las emisiones asociadas al sector eléctrico.
 
     p.mb-5(data-aos="fade-left") Durante el periodo comprendido entre agosto de 2024 y julio de 2025, más de las tres cuartas partes del consumo eléctrico del país provinieron de fuentes bajas en carbono, lo que representa alrededor del 74 % del total. La energía hidroeléctrica continúa siendo la principal fuente, aportando aproximadamente el 65 %. Las fuentes fósiles, por su parte, generaron algo más de una cuarta parte de la electricidad, con contribuciones cercanas al 14 % por parte del gas y al 8 % por parte del carbón. Aunque aún es minoritaria, la energía solar alcanzó un aporte cercano al 5 %. El consumo de petróleo y biocombustibles aparece en proporciones marginales.
 
@@ -48,58 +48,68 @@
       .col-lg-12
         .bg4.p-4.mb-2
           .titulo-sexto.mb-4
-            h5 Figura 13. 
+            h5 Figura 12. 
             | Composición matriz energética colombiana para el año 2024
           .row.justify-content-center.align-items-center.mb-0
             .col-lg-8
               img.mb-0(src='@/assets/curso/tema3/6.svg' alt='Gráfico circular que muestra la composición de la matriz eléctrica de Colombia, donde el 64 % corresponde a fuentes bajas en carbono, principalmente hidroeléctrica con un 58.1 %, seguida de gas, carbón, solar, biocombustibles y petróleo.')
         figcaption Nota. Adaptado de Matriz Energética de Colombia, de Low Carbon Power, 2024, LowCarbonPower.org.
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+    .tit.mb-5
+      img(:src="require_src('@/assets/curso/tema1/sub.svg')")
+      h3.mb-0 Retos estratégicos
+
+    .row.justify-content-center.align-items-center.mb-4(data-aos="fade-right")
       .col-lg-9
-        .tit.mb-5
-          img(:src="require_src('@/assets/curso/tema1/sub.svg')")
-          h3.mb-0 Retos estratégicos
-        ul.lista-ul.mb-4
+        p.mb-4 La transformación de la matriz de generación eléctrica en Colombia plantea retos estratégicos que requieren acciones orientadas a fortalecer la seguridad energética, diversificar las fuentes de generación y garantizar la sostenibilidad ambiental. Entre los principales desafíos se destacan: 
+        ul.lista-ul.mb-0
           li.d-flex.mb-2
             i.fas.fa-angle-right
-            p.mb-0 #[b Seguridad del suministro:] garantizar que la demanda creciente se cubra incluso durante la escasez hídrica. 
+            p.mb-0 #[b Seguridad del suministro:] garantizar la atención continua de la demanda eléctrica, especialmente durante periodos de escasez hídrica y variabilidad climática, mediante el fortalecimiento de la capacidad de generación y la disponibilidad de fuentes complementarias. 
           li.d-flex.mb-2
             i.fas.fa-angle-right
-            p.mb-0 #[b Integración de ERNC:] asegurar la estabilidad de la red y la infraestructura de transmisión necesaria para conectar los grandes proyectos solares y eólicos, a menudo ubicados en zonas remotas.
+            p.mb-0 #[b Integración de energías renovables no convencionales (ERNC):] fortalecer la infraestructura de transmisión y distribución, así como las condiciones técnicas necesarias para incorporar nuevos proyectos solares y eólicos al Sistema Interconectado Nacional (SIN).
           li.d-flex.mb-2
             i.fas.fa-angle-right
-            p.mb-0 #[b Gestión ambiental:] controlar los impactos generados por la extracción y el transporte de los combustibles de respaldo.
-        .bg24.p-4
-          p.mb-0 Durante el primer semestre de 2024 se declararon en operación comercial 32 proyectos de generación y 8 de transmisión, los cuales ingresaron para fortalecer la flexibilidad, seguridad y confiabilidad del Sistema Interconectado Nacional (SIN). Con la entrada de estos nuevos proyectos de generación el SIN ha superado el primer gigavatio de capacidad proveniente de fuentes renovables, no obstante, continúa el camino hacia la diversificación y transformación energética de nuestra matriz de generación de energía eléctrica.
+            p.mb-0 #[b Diversificación de la matriz de generación:] promover la incorporación de diferentes tecnologías y fuentes energéticas que permitan reducir la dependencia de la generación hidroeléctrica y mejorar la capacidad de respuesta ante cambios en las condiciones climáticas.
+          li.d-flex.mb-0
+            i.fas.fa-angle-right
+            p.mb-0 #[b Gestión ambiental:]  prevenir, controlar y mitigar los impactos ambientales asociados con la construcción, operación y mantenimiento de los proyectos de generación, así como con la extracción y el transporte de combustibles utilizados en las plantas térmicas.
       .col-lg-3.d-none.d-lg-block
         img(src='@/assets/curso/tema3/7.png')
 
-    p.mb-5(data-aos="fade-right") Con la entrada en operación de los proyectos de generación, contamos con una capacidad efectiva neta instalada de 20.767 MW en nuestra matriz de generación a corte de junio de 2024 y están en pruebas 514 MW de energía solar, 32 MW de energía eólica y 12.5 MW de energía hidráulica”, afirma Juan Carlos Morales Ruíz, gerente Centro Nacional de Despacho.
+    .bg24.p-4.mb-5 
+      p.mb-0 Durante el tercer trimestre de 2026 ingresaron cuarenta y dos (42) proyectos de generación de energía eléctrica, con una capacidad total de 698,2 MW, distribuidos en diferentes departamentos del territorio nacional. Estas iniciativas contribuyen al fortalecimiento de la capacidad de generación del país y a la diversificación de la matriz energética, mediante la incorporación de proyectos de generación distribuida y otras alternativas de aprovechamiento de fuentes renovables. 
+
+    p.mb-5(data-aos="fade-right") La distribución geográfica de estos proyectos evidencia una importante participación de departamentos como Cundinamarca, Atlántico, Cesar y Tolima, entre otros, lo que refleja el desarrollo de nuevas iniciativas energéticas en diferentes regiones de Colombia. Su incorporación representa un avance en el fortalecimiento del Sistema Interconectado Nacional (SIN) y plantea la necesidad de continuar desarrollando estrategias de planificación, infraestructura y gestión ambiental que permitan garantizar una transición energética sostenible, segura y confiable. 
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-12
         .bg4.p-4.mb-2
           .titulo-sexto.mb-4
-            h5 Figura 14. 
+            h5 Figura 13. 
             | Proyectos de generación de energía para el año 2024
           .row.justify-content-center.align-items-center.mb-0
-            .col-lg-8
-              img.mb-0(src='@/assets/curso/tema3/8.svg' alt='Mapa de Colombia que muestra, por departamentos, la ubicación y capacidad en megavatios de diferentes proyectos de generación energética instalados en 2024.')
+            .col-lg-9
+              img.mb-0(src='@/assets/curso/tema3/8.png' alt='Mapa de Colombia que muestra, por departamentos, la ubicación y capacidad en megavatios de diferentes proyectos de generación energética instalados en 2024.')
         figcaption Nota. Adaptado de Proyectos de generación primer semestre del 2024, de Andesco, 2024.
 
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-6
-        p.mb-lg-3.mb-4 De los 32 proyectos de generación, 29 son de tecnología solar y 3 térmicas. Asimismo, 12 son de generación distribuida, es decir, plantas que generan energía eléctrica con capacidad instalada menor a 1 MW y que se encuentran instaladas cerca de los centros de consumo; y 5 son autogeneradores a gran escala que entregan energía al SIN, los cuales están reglamentados por la resolución CREG 174 de 2021.
-        p.mb-lg-3.mb-4 Durante el primer semestre, entraron en operación las primeras plantas solares despachadas centralmente: Portón del Sol de 102 MW y El Paso de 68 MW. A estas se sumaron 5 plantas: Tepuy de 83 MW, La Unión de 100 MW, Fundación de 90 MW, La Loma de 150 MW y La Mata de 80 MW. 
-        .bg25.p-4.mb-lg-0.mb-5
-          p.mb-0 Estas plantas aportan 673 MW a la capacidad efectiva neta del SIN. Además, la capacidad del sistema se vio reforzada con la entrada en operación de la planta térmica termocaribe 3 de 52 MW. Con lo anterior, a 30 de junio de 2024 la matriz de generación del SIN tiene los siguientes porcentajes de participación por tecnología: 
+        p.mb-4 Durante el tercer trimestre de 2026 ingresaron cuarenta y dos (42) proyectos de generación de energía eléctrica, con una capacidad total de 698,2 MW. Estos proyectos se encuentran distribuidos en diferentes departamentos de Colombia y corresponden a iniciativas de generación que contribuyen al fortalecimiento de la capacidad energética del país. 
+        p.mb-4 Entre los departamentos con proyectos registrados se destacan Cundinamarca, con 309,9 MW; Atlántico, con 184,99 MW; Cesar, con 80 MW; Tolima, con 48,8 MW; Norte de Santander, con 19,9 MW; Antioquia, con 13,86 MW; Magdalena, con 11,88 MW, y Caldas, con 9,2 MW, entre otros. Asimismo, se identifican proyectos de generación distribuida y otras iniciativas de generación solar, cuyos nombres y capacidades se presentan en el mapa.  
+        .row.justify-content-center.align-items-stretch.mb-0
+          .col-lg-6
+            img.h-100(src='@/assets/curso/tema3/11.png')
+          .col-lg-6
+            .bg25.p-4.mb-lg-0.mb-5.cen.h-100
+              p.mb-0 La incorporación de estos proyectos representa un aporte al desarrollo de la matriz energética nacional, al ampliar la capacidad de generación eléctrica y fortalecer la participación de nuevas iniciativas en el Sistema Interconectado Nacional (SIN). 
       .col-lg-6
         .titulo-sexto.mb-lg-5.mb-4
-          h5 Figura 15. 
-          | Tipos de proyectos de generación de energía para el año 2024
-        img.mb-4(src='@/assets/curso/tema3/9.svg' alt='Tabla que muestra la capacidad efectiva neta en megavatios de tres tecnologías de generación eléctrica en Colombia: hidráulica (13.220 MW, 63,7 %), térmica (6.274 MW, 30,2 %) y solar (1.273 MW, 6,1 %).')
-        figcaption Nota. Adaptado de Proyectos de generación primer semestre del 2024, de Andesco, 2024. 
+          h5 Figura 14. 
+          | Capacidad de los proyectos de generación por departamento
+        img.mb-2(src='@/assets/curso/tema3/9.svg' alt='Tabla que muestra la capacidad efectiva neta en megavatios de tres tecnologías de generación eléctrica en Colombia: hidráulica (13.220 MW, 63,7 %), térmica (6.274 MW, 30,2 %) y solar (1.273 MW, 6,1 %).')
+        figcaption Nota. Adaptado de Proyectos de generación del tercer trimestre de 2026, de XM, 2026.
 
 
     separador

@@ -28,35 +28,35 @@
           PasosB.color-acento-botones
             .row.justify-content-center.align-items-center(titulo="")
               .col-lg-5.mb-lg-0.mb-4
-                h4.mb-4 a) Extracción de materias primas: 
+                h4.mb-4 Extracción de materias primas: 
                 p.mb-4 Se refiere a la obtención de los materiales o combustibles.
                 p.mb-0 #[b Ejemplo:] la minería de carbón, la extracción de petróleo y gas, o la obtención de silicio y metales raros para paneles solares y baterías.
               .col-lg-5.col-md-8.col-10
                 img(src='@/assets/curso/tema2/2.png')
             .row.justify-content-center.align-items-center(titulo="")
               .col-lg-5.mb-lg-0.mb-4
-                h4.mb-4 b) Procesamiento y fabricación: 
+                h4.mb-4 Procesamiento y fabricación: 
                 p.mb-4 Transformación de la materia prima en un producto utilizable (combustible, equipo, infraestructura).
                 p.mb-0 #[b Ejemplo:] refinación de petróleo, fabricación de turbinas eólicas, producción de acero para torres de alta tensión.
               .col-lg-5.col-md-8.col-10
                 img(src='@/assets/curso/tema2/3.png')
             .row.justify-content-center.align-items-center(titulo="")
               .col-lg-5.mb-lg-0.mb-4
-                h4.mb-4 c) Transporte y distribución: 
+                h4.mb-4 Transporte y distribución: 
                 p.mb-4 La logística para llevar el combustible o el equipo al punto de uso, y el transporte de la energía (líneas de transmisión y distribución).
                 p.mb-0 #[b Ejemplo:] suministro de energía eléctrica desde una central generadora hasta una edificación, pasando por líneas de transmisión, subestaciones y redes de distribución locales.
               .col-lg-5.col-md-8.col-10
                 img(src='@/assets/curso/tema2/4.png')
             .row.justify-content-center.align-items-center(titulo="")
               .col-lg-5.mb-lg-0.mb-4
-                h4.mb-4 d) Uso y operación (consumo): 
+                h4.mb-4 Uso y operación (consumo): 
                 p.mb-4 Es la fase donde el proceso consume energía y es el foco de la eficiencia.
                 p.mb-0 #[b Ejemplo:] funcionamiento de un motor, generación de energía en una planta, iluminación de un edificio. 
               .col-lg-5.col-md-8.col-10
                 img(src='@/assets/curso/tema2/5.png')
             .row.justify-content-center.align-items-center(titulo="")
               .col-lg-5.mb-lg-0.mb-4
-                h4.mb-4 e) Disposición de residuos (fin de ciclo):  
+                h4.mb-4 Disposición de residuos (fin de ciclo):  
                 p.mb-4 El manejo de los materiales cuando el producto o la infraestructura llegan al final de su vida útil.
                 p.mb-0 #[b Ejemplo:] desmantelamiento de una central, gestión de cenizas de carbón, reciclaje o confinamiento de baterías de litio.
               .col-lg-5.col-md-8.col-10
@@ -65,7 +65,7 @@
     .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
       .col-lg-12
         .titulo-sexto
-          h5 Figura 12. 
+          h5 Figura 11. 
           | Ejemplo de ciclo de vida
         .row.justify-content-center.align-items-center.mb-0
           .col-lg-10
@@ -142,7 +142,7 @@
     .row.justify-content-center.align-items-start.mb-0
       .col-lg-8
         AcordionA.activ(tipo="a" clase-tarjeta="tarjeta tarjeta--azull").mb-0(data-aos="fade-left")
-          .row.justify-content-center.align-items.p-0(titulo="a) La eficiencia energética es universalmente reconocida como el “primer combustible”")
+          .row.justify-content-center.align-items.p-0(titulo="La eficiencia energética es universalmente reconocida como el “primer combustible”")
             .col-lg-11.mb-0
               ul.lista-ul.mb-0.mx-lg-4
                 li.d-flex.mb-2
@@ -154,7 +154,7 @@
                 li.d-flex.mb-0
                   i.fas.fa-angle-right.t2
                   p.mb-0 #[b Vínculo con el análisis:] una estrategia de eficiencia es la que ofrece el periodo de recuperación (PR) más corto y el mayor valor actual neto (VAN), ya que el costo de la energía no utilizada es cero.
-          .row.justify-content-center.align-items.p-0(titulo="b) Renovabilidad (descarbonización de la fuente)")
+          .row.justify-content-center.align-items.p-0(titulo="Renovabilidad (descarbonización de la fuente)")
             .col-lg-11.mb-0
               p.mb-4.mx-lg-4 Este principio se enfoca en la fuente de la energía consumida:
               ul.lista-ul.mb-0.mx-lg-4
@@ -167,7 +167,7 @@
                 li.d-flex.mb-0
                   i.fas.fa-angle-right.t2
                   p.mb-0 #[b Vínculo con ACV:] la renovabilidad ataca directamente el impacto ambiental en la fase de generación / combustión y es clave para el cumplimiento de las metas climáticas nacionales (NDC).
-          .row.justify-content-center.align-items.p-0(titulo="c) Resiliencia (la seguridad del suministro)")
+          .row.justify-content-center.align-items.p-0(titulo="Resiliencia (la seguridad del suministro)")
             .col-lg-11.mb-0
               p.mb-4.mx-lg-4 La resiliencia aborda la vulnerabilidad del sistema energético frente a amenazas:
               ul.lista-ul.mb-0.mx-lg-4
@@ -180,7 +180,7 @@
                 li.d-flex.mb-0
                   i.fas.fa-angle-right.t2
                   p.mb-0 #[b Vínculo con el contexto:] en Colombia, la dependencia histórica del agua hace que la Resiliencia sea un principio vital para mitigar los riesgos asociados a los fenómenos de El Niño.
-          .row.justify-content-center.align-items.p-0(titulo="d) Circularidad (gestión del fin de ciclo)")
+          .row.justify-content-center.align-items.p-0(titulo="Circularidad (gestión del fin de ciclo)")
             .col-lg-11.mb-0
               p.mb-4.mx-lg-4 Este principio aplica el modelo de economía circular a los activos energéticos:
               ul.lista-ul.mb-0.mx-lg-4

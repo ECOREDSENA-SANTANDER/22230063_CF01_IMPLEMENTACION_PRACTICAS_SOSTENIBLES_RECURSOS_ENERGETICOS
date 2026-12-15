@@ -47,18 +47,16 @@
             h4.text-center.mb-0.ps-lg-4.pe-lg-4.ps-3.pe-3 Pilar económico (prosperidad)
           p.mb-2.text-center Viabilidad económica y generación de riqueza de manera responsable (ejemplo rentabilidad a largo plazo, eficiencia de costos).
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
-      .col-lg-6.mb-lg-0.mb-5
-        .bg4.p-4.mb-2
+    .bg4.p-4.mb-2
+      .row.justify-content-center.align-items-center.mb-0(data-aos="fade-left")
+        .col-lg-6.mb-lg-0.mb-4
           .titulo-sexto
             h5 Figura 1. 
             | Diagrama del desarrollo sostenible
           img.mb-0(src='@/assets/curso/tema1/5.png' alt='Diagrama del desarrollo sostenible que muestra la intersección de los pilares social, económico y medioambiental, destacando sus áreas de equilibrio como equitativo, viable y vivible.')
-        figcaption Nota. Adaptado de Componentes del desarrollo sostenible, de Contenidos Sucerman, s.f. 
-      .col-lg-6
-        .bg5.p-lg-5.p-4
-          p.mb-0.mx-lg-5.mx-0.tex La verdadera sostenibilidad se alcanza en la intersección de los tres pilares fundamentales económico, social y ambiental, donde el crecimiento económico se desarrolla de manera justa, equitativa y responsable, sin comprometer la integridad de los recursos naturales ni afectar el bienestar de las generaciones presentes y futuras. Solo mediante un equilibrio consciente entre estos componentes es posible garantizar un modelo de desarrollo que perdure en el tiempo y que responda a las necesidades de la sociedad sin degradar el entorno que la sustenta.
-
+        .col-lg-6
+          p.mb-0 La verdadera sostenibilidad se alcanza en la intersección de los tres pilares fundamentales económico, social y ambiental, donde el crecimiento económico se desarrolla de manera justa, equitativa y responsable, sin comprometer la integridad de los recursos naturales ni afectar el bienestar de las generaciones presentes y futuras. Solo mediante un equilibrio consciente entre estos componentes es posible garantizar un modelo de desarrollo que perdure en el tiempo y que responda a las necesidades de la sociedad sin degradar el entorno que la sustenta.
+    figcaption.mb-5 Fuente: Sucerman, (2024).
     .row.justify-content-center.align-items-start.mb-0(data-aos="fade-right")
       .col-lg-8
         AcordionA.press(tipo="b" clase-tarjeta="tarjeta tarjeta--grey")
@@ -87,17 +85,14 @@
         img(src='@/assets/curso/tema1/7.png')     
       .col-lg-7
         p.mb-4 El consumo energético se refiere a la cantidad de energía utilizada por un proceso, sistema o instalación en un período determinado. Para una gestión eficiente, es vital clasificar este consumo:
-        .row.justify-content-center.align-items-center.mb-0
-          .col-lg-2.d-none.d-lg-block
-            img.img-t.img-a(src='@/assets/curso/tema1/8.svg')     
-          .col-lg-10
-            ul.lista-ul.mb-0
-              li.d-flex.mb-4
-                i.fas.fa-angle-right
-                p.mb-0 #[b Consumo activo (kWh):] es la energía que efectivamente realiza un trabajo útil (mover un motor, iluminar un espacio). Es la principal unidad de cobro.
-              li.d-flex.mb-0
-                i.fas.fa-angle-right
-                p.mb-0 #[b Consumo reactivo (kVArh):] es la energía que los equipos inductivos (motores, transformadores) necesitan para generar campos magnéticos. Un exceso de consumo reactivo implica una penalización económica en la factura y una ineficiencia técnica.
+        .bg55.p-4.mb-0 
+          ul.lista-ul.mb-0
+            li.d-flex.mb-3
+              i.fas.fa-angle-right
+              p.mb-0 #[b Consumo activo (kWh – kilovatio-hora):] es la energía que efectivamente realiza un trabajo útil (mover un motor, iluminar un espacio). Es la principal unidad de cobro.
+            li.d-flex.mb-0
+              i.fas.fa-angle-right
+              p.mb-0 #[b Consumo reactivo (kVArh – kilovoltio-amperio reactivo-hora):] es la energía que los equipos inductivos (motores, transformadores) necesitan para generar campos magnéticos. Un exceso de consumo reactivo implica una penalización económica en la factura y una ineficiencia técnica.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
       .col-lg-8.pe-lg-0
@@ -109,14 +104,16 @@
         .bg7.p-4
           img.img-t.img-a(src='@/assets/curso/tema1/9.svg')   
 
-    p.mb-5(data-aos="fade-left") #[b Ejemplo:] un genio pensó una vez en explicar la relación entre kW y kVA utilizando algo que todos pudieran entender: una cerveza. Para ello, se plantea una situación en la que una persona está sentada en un bar, con un vaso de cerveza en la mano. El contenido total del vaso (líquido + espuma) representa los kVA. Sin embargo, solo la parte líquida de la cerveza calma la sed, es decir, los kW. Cuanto mejor sea el trabajo del barman (cuanto más eficiente sea el sistema eléctrico), mayor será la cantidad de cerveza (kW) disponible.  
+    p.mb-4(data-aos="fade-left") #[b Ejemplo:] un genio pensó una vez en explicar la relación entre kW y kVA utilizando algo que todos pudieran entender: una cerveza. Para ello, se plantea una situación en la que una persona está sentada en un bar, con un vaso de cerveza en la mano. El contenido total del vaso (líquido + espuma) representa los kVA. Sin embargo, solo la parte líquida de la cerveza calma la sed, es decir, los kW. Cuanto mejor sea el trabajo del barman (cuanto más eficiente sea el sistema eléctrico), mayor será la cantidad de cerveza (kW) disponible.  
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="fade-right")
+    .row.justify-content-center.align-items-center.mb-0(data-aos="fade-right")
       .col-lg-12
         .titulo-sexto
           h5 Figura 2. 
           | Diferencia entre kW y kVA
-        img.mb-2(src='@/assets/curso/tema1/10.png' alt='Imagen comparativa que utiliza un vaso de cerveza para ilustrar la relación entre potencia activa, potencia reactiva y potencia aparente, diferenciando energía útil y energía perdida.')
+    .row.justify-content-center.align-items-center.mb-5
+      .col-lg-8
+        img.mb-2(src='@/assets/curso/tema1/10.png' alt='Figura que presenta la relación entre potencia activa, reactiva y aparente, y diferencia las unidades de medida de potencia y energía eléctrica.')
         figcaption Nota. Adaptado de ¿Sabes cuál es la diferencia entre kW y kVA?, de Cumandes, 2025, Blog Cumandes.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
@@ -220,7 +217,7 @@
           SlyderA(tipo="b")
             .row.justify-content-center.align-items-end.p-0.p-lg-4
               .col-lg-6.mb-lg-0.mb-4
-                p.mb-4 #[b a) Datos del usuario y periodo de facturación:]  esta sección es crucial para el seguimiento administrativo del consumo. 
+                p.mb-4 #[b Datos del usuario y periodo de facturación:]  esta sección es crucial para el seguimiento administrativo del consumo. 
                 ul.lista-ul.mb-0
                   li.d-flex.mb-3
                     i.fas.fa-angle-right
@@ -235,7 +232,7 @@
                 img.mb-0(src="@/assets/curso/tema1/15.png")
             .row.justify-content-center.align-items-end.p-0.p-lg-4
               .col-lg-6.mb-lg-0.mb-4
-                p.mb-4 #[b b)	Información técnica del consumo:]  aquí se traduce el uso de la energía en datos medibles:
+                p.mb-4 #[b Información técnica del consumo:]  aquí se traduce el uso de la energía en datos medibles:
                 ul.lista-ul.mb-0
                   li.d-flex.mb-3
                     i.fas.fa-angle-right
@@ -250,12 +247,13 @@
                 img.mb-0(src="@/assets/curso/tema1/16.png")
             .row.justify-content-center.align-items-end.p-0.p-lg-4
               .col-lg-6.mb-lg-0.mb-4
-                p.mb-4 #[b c) El costo unitario (CU) y la estructura tarifaria:]
+                p.mb-4 #[b El costo unitario (CU) y la estructura tarifaria:]
                 p.mb-4 El costo total que paga el usuario por cada kWh consumido se conoce como costo unitario de prestación del servicio (CU). Este costo no es uniforme y se compone de varios elementos definidos por la regulación de la Comisión de Regulación de Energía y Gas (CREG). Entender estos componentes es esencial para determinar la viabilidad económica de cualquier proyecto de eficiencia.
                 .titulo-sexto
-                  h5 Figura 3. 
+                  h5
                   | Ecuación del costo unitario de energía
-                img.img-t.img-a(src='@/assets/curso/tema1/18.svg' alt='Ecuación que representa el costo unitario de energía, expresada como CU igual a la suma de varios componentes: Ci, Ti, Di, Ci, Ri y Pi.')
+                .ec-caja.mb-4
+                  p.mb-0.ec-28 CU = Ci + Ti + Di + Ci + Ri + Pi
               .col-lg-5.col-md-8.col-10
                 img.mb-0(src="@/assets/curso/tema1/17.png")
 
@@ -333,13 +331,13 @@
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
         .titulo-sexto
-          h5 Figura 4. 
+          h5 Figura 3. 
           | Ejemplo factura Enel parte frontal 1
-        img.mb-2(src='@/assets/curso/tema1/22.svg' alt='Imagen de una factura de energía de Enel que muestra el número de cliente, la información del titular y un aviso destacado sobre la entrega del recibo.')
+        img.mb-2(src='@/assets/curso/tema1/22.png' alt='Imagen de una factura de energía de Enel que muestra el número de cliente, la información del titular y un aviso destacado sobre la entrega del recibo.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
       .col-lg-6
         .bg13.p-4
-          p.mb-4.mx-lg-5.mt-lg-1 En la Figura 4, los números corresponden a los siguientes elementos: 
+          p.mb-4.mx-lg-5.mt-lg-1 En la Figura 3, los números corresponden a los siguientes elementos: 
           ul.lista-ul.mb-0.mb-lg-1.mx-lg-4
             li.d-flex.mb-lg-4.mb-3
               i.fas.fa-pencil
@@ -351,17 +349,17 @@
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
         .titulo-sexto
-          h5 Figura 5. 
+          h5 Figura 4. 
           | Ejemplo factura Enel parte frontal 2
-        img.mb-2(src='@/assets/curso/tema1/23.svg' alt='Gráfica de consumo de energía que muestra el comportamiento mensual, los días facturados, el consumo total del mes y los valores aplicados en la factura.')
+        img.mb-2(src='@/assets/curso/tema1/23.png' alt='Gráfica de consumo de energía que muestra el comportamiento mensual, los días facturados, el consumo total del mes y los valores aplicados en la factura.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025.  
       .col-lg-6
         .bg13.p-4
-          p.mb-4.mx-lg-5.mt-lg-0 En la Figura 5, los números corresponden a los siguientes elementos:
+          p.mb-4.mx-lg-5.mt-lg-0 En la Figura 4 los números corresponden de la siguiente manera:
           ul.lista-ul.mb-0.mb-lg-0.mx-lg-4
             li.d-flex.mb-1
               i.fas.fa-pencil
-              p.mb-0 #[b Número 3. Histórico de consumo:] corresponde al nombre del titular de la cuenta y a la dirección registrada en la factura.
+              p.mb-0 #[b Número 3. Datos del titular:] corresponde al nombre del titular de la cuenta y a la dirección registrada en la factura. 
             li.d-flex.mb-lg-1.mb-0
               i.fas.fa-pencil
               p.mb-0 #[b Número 4. Aviso informativo:] en la factura se presenta información sobre si fue posible realizar la lectura del medidor. Además, mediante un semáforo de colores (verde, amarillo o rojo), se indica si el consumo de energía se encuentra dentro de los valores habituales o presenta un comportamiento diferente. Para consultar esta información, se debe ingresar a la página principal de la empresa. 
@@ -389,13 +387,13 @@
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
         .titulo-sexto
-          h5 Figura 6. 
+          h5 Figura 5. 
           | Ejemplo factura Enel parte frontal 3
-        img.mb-2(src='@/assets/curso/tema1/25.svg' alt='Vista parcial de la factura de Enel que resalta las secciones Información de la cuenta, Calidad del servicio, Contáctanos y el enlace a términos y condiciones.')
+        img.mb-2(src='@/assets/curso/tema1/25.png' alt='Vista parcial de la factura de Enel que resalta las secciones Información de la cuenta, Calidad del servicio, Contáctanos y el enlace a términos y condiciones.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025.  
       .col-lg-6
         .bg13.p-4
-          p.mb-4.mx-lg-5.mt-lg-4 En la Figura 6, los números corresponden a los siguientes elementos:
+          p.mb-4.mx-lg-5.mt-lg-4 En la Figura 5, los números corresponden a los siguientes elementos:
           ul.lista-ul.mb-0.mb-lg-4.mx-lg-4
             li.d-flex.mb-3
               i.fas.fa-pencil
@@ -407,33 +405,40 @@
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6.order-lg-1.order-md-2.order-2
         .bg13.p-4
-          p.mb-4.mx-lg-5.mt-lg-5 En la Figura 7, el número corresponde al siguiente elemento: 
+          p.mb-4.mx-lg-5.mt-lg-5 En la Figura 6, el número corresponde al siguiente elemento: 
           ul.lista-ul.mb-0.mx-lg-4.mb-lg-3
             li.d-flex.mb-1
               i.fas.fa-pencil
               p.mb-0 #[b Número 11. Medios de pago:] presenta los canales físicos y virtuales habilitados por la empresa para realizar el pago de la factura de energía. Esta sección incluye información sobre las diferentes opciones disponibles, como aplicaciones bancarias, plataformas de internet, cajeros electrónicos, débito automático, billeteras virtuales y corresponsales bancarios. Asimismo, incorpora un código QR para efectuar pagos en línea e información sobre la red de aliados, centros de servicio y establecimientos autorizados. De esta manera, se facilita al usuario el acceso a diversas alternativas para cumplir con su obligación de pago de forma ágil y segura.
       .col-lg-6.mb-lg-0.mb-5.order-lg-2.order-md-1.order-1
         .titulo-sexto
-          h5 Figura 7. 
-          | Ejemplo factura Enel parte frontal 4
-        img.mb-2(src='@/assets/curso/tema1/26.svg' alt='Imagen con información sobre los medios de pago de una factura de servicios públicos, incluyendo opciones presenciales, virtuales y puntos de atención al usuario.')
+          h5 Figura 6. 
+          | Ejemplo factura Enel parte posterior 4
+        img.mb-2(src='@/assets/curso/tema1/26.png' alt='Imagen con información sobre los medios de pago de una factura de servicios públicos, incluyendo opciones presenciales, virtuales y puntos de atención al usuario.')
         figcaption Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
     
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
         .titulo-sexto
-          h5 Figura 8. 
+          h5 Figura 7. 
           | Ejemplo factura Enel parte posterior 1
-        img.mb-2(src='@/assets/curso/tema1/27.svg' alt='Resumen del valor total a pagar en una factura de energía, mostrando los componentes cobrados y las fechas de pago oportuno, suspensión y lectura del medidor.')
+        img.mb-2(src='@/assets/curso/tema1/27.png' alt='Resumen del valor total a pagar en una factura de energía, mostrando los componentes cobrados y las fechas de pago oportuno, suspensión y lectura del medidor.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
       .col-lg-6
         .bg13.p-4
-          p.mb-2 En la Figura 8, los números corresponden a los siguientes elementos:
+          p.mb-2 En la Figura 7, los números corresponden a los siguientes elementos:
           p.mb-3 #[b Número 1. Total a pagar y valores a pagar de cada servicio y/o producto:] el valor total de la factura corresponde a todos los cobros asociados a la cuenta. Es decir, además del cobro por energía, puede incluir otros conceptos, como el servicio de aseo, Crédito Fácil CODENSA, productos y servicios de valor agregado, asistencias y publicaciones, entre otros.    
-          p.mb-3 Por cada servicio o producto incluido en la factura, se presenta un ícono con un color representativo que permite identificar fácilmente los conceptos facturados:           
-          p.mb-0 - Color verde: identifica los valores relacionados con el consumo de energía y otros cobros asociados a este servicio.
-          p.mb-0 - Color rosado: identifica los cobros correspondientes a otros productos y servicios aplicables a la cuenta, como Crédito Fácil CODENSA, asistencias y publicaciones, entre otros.
-          p.mb-0 - Color azul: identifica los valores correspondientes al cobro por el servicio de aseo.
+          p.mb-3 Por cada servicio o producto incluido en la factura, se presenta un ícono con un color representativo que permite identificar fácilmente los conceptos facturados: 
+          ul.lista-ul.mb-0
+            li.d-flex.mb-0
+              i.lista-ul__vineta 
+              p.mb-0 Color verde: identifica los valores relacionados con el consumo de energía y otros cobros asociados a este servicio.
+            li.d-flex.mb-0
+              i.lista-ul__vineta 
+              p.mb-0 Color rosado: identifica los cobros correspondientes a otros productos y servicios aplicables a la cuenta, como Crédito Fácil CODENSA, asistencias y publicaciones, entre otros.
+            li.d-flex.mb-0
+              i.lista-ul__vineta 
+              p.mb-0 Color azul: identifica los valores correspondientes al cobro por el servicio de aseo.
             
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-7.mb-0
@@ -479,21 +484,26 @@
     .row
       .col-lg-12
         .titulo-sexto
-          h5 Figura 9. 
-          | Ejemplo factura Enel (detalle de otros cobros) parte posterior 2 
+          h5 Figura 8. 
+          | Figura 8. Ejemplo factura Enel detalle de otros cobros en recibo de electricidad. Parte posterior 2 
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
-        img.mb-2(src='@/assets/curso/tema1/43.svg' alt='Resumen de los valores detallados en la factura de energía y aseo, mostrando los cobros desglosados por conceptos, subtotales, totales por servicio y datos de facturación del usuario.')
+        img.mb-2(src='@/assets/curso/tema1/43.png' alt='Resumen de los valores detallados en la factura de energía y aseo, mostrando los cobros desglosados por conceptos, subtotales, totales por servicio y datos de facturación del usuario.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
       .col-lg-6
         .bg13.p-4
-          p.mb-lg-1.mb-4.mx-lg-4.mt-lg-0 En la Figura 9, los números corresponden a los siguientes elementos: 
-          ul.lista-ul.mb-0.mx-lg-0
+          p.mb-lg-1.mb-4.mx-lg-4.mt-lg-0 En la Figura 8, los números corresponden a los siguientes elementos: 
+          ul.lista-ul.mb-2.mx-lg-0
             li.d-flex.mb-0
               i.fas.fa-pencil
               p.mb-0 #[b Número 9. Cajetillas de cobro:] por cada uno de los cobros aplicados en la factura, se presenta una cajetilla del color correspondiente, con el detalle de los valores facturados: 
-          p.mb-0.mx-lg-4.mx-4 • Consumo y otros cobros asociados al servicio de energía (color verde).
-          p.mb-0.mx-lg-4.mx-4 • Otros cobros correspondientes a productos y servicios (color rosado).
+          ul.lista-ul.mb-2.mx-4
+            li.d-flex.mb-0
+              i.lista-ul__vineta 
+              p.mb-0 Consumo y otros cobros asociados al servicio de energía (color verde).
+            li.d-flex.mb-0
+              i.lista-ul__vineta 
+              p.mb-0 Otros cobros correspondientes a productos y servicios (color rosado).
           ul.lista-ul.mb-0.mx-lg-0
             li.d-flex.mb-0
               i.fas.fa-pencil
@@ -502,15 +512,15 @@
     .row
       .col-lg-12
         .titulo-sexto
-          h5 Figura 10. 
-          | Ejemplo factura Enel (detalle del servicio de aseo) parte posterior 3
+          h5 Figura 9. 
+          | Ejemplo factura Enel detalle del servicio de aseo en la factura. Parte posterior 3
     .row.justify-content-center.align-items-end.mb-5(data-aos="fade-left")
       .col-lg-6
-        img.mb-2(src='@/assets/curso/tema1/44.svg' alt='Factura de aseo de SER AMBIENTAL S.A.S. E.S.P. con información del usuario, costos por tarifas, estado de cuenta y total a pagar.')
+        img.mb-2(src='@/assets/curso/tema1/44.png' alt='Factura de aseo de SER AMBIENTAL S.A.S. E.S.P. con información del usuario, costos por tarifas, estado de cuenta y total a pagar.')
         figcaption.mb-lg-0.mb-5 Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
       .col-lg-6
         .bg13.p-4.p-lg-5
-          p.mb-4.mx-lg-5.mt-lg-4 En la Figura 10, el número corresponde al siguiente elemento: 
+          p.mb-4.mx-lg-5.mt-lg-4 En la Figura 9, el número corresponde al siguiente elemento: 
           ul.lista-ul.mb-0.mx-lg-4.mb-lg-2
             li.d-flex.mb-0
               i.fas.fa-pencil
@@ -519,20 +529,20 @@
     .row
       .col-lg-12
         .titulo-sexto
-          h5 Figura 11. 
-          | Ejemplo factura Enel (información de pago) parte posterior 4
+          h5 Figura 10. 
+          | Ejemplo factura Enel información de pago en la factura de servicios. Parte posterior 4
     .row.justify-content-center.align-items-center.mb-0
       .col-lg-12
         .bg1.p-lg-5.p-4
           .row.justify-content-center.align-items-center.mb-0
             .col-lg-6.mb-lg-0.mb-4
-              p.mb-4.mx-lg-4.mt-lg-4 En la Figura 11, los números corresponden de la siguiente manera:
+              p.mb-4.mx-lg-4.mt-lg-4 En la Figura 10, los números corresponden de la siguiente manera:
               ul.lista-ul.mb-0.mx-lg-0.mb-lg-4
                 li.d-flex.mb-0
                   i.fas.fa-pencil
                   p.mb-0 #[b Número 12. Calidad del servicio:] en esta gráfica se muestra el número de horas con interrupción del servicio y el número de interrupciones (eventos) durante el periodo facturado.
             .col-lg-6
-              img.mb-2(src='@/assets/curso/tema1/45.svg' alt='Factura de servicios públicos con código QR y de barras, información contractual, calidad del servicio, fecha de pago y valor total a pagar.')
+              img.mb-2(src='@/assets/curso/tema1/45.png' alt='Factura de servicios públicos con código QR y de barras, información contractual, calidad del servicio, fecha de pago y valor total a pagar.')
               figcaption Nota. Tomado de ¿Cómo leer tu factura de energía?, de Enel Colombia, 2025. 
 
 
@@ -545,11 +555,8 @@
         img(src='@/assets/curso/tema1/29.png')     
       .col-lg-8
         p.mb-4 La aplicación práctica del análisis de consumo constituye un paso esencial en la gestión energética, ya que permite comprender cómo se utilizan los recursos dentro de un proceso o instalación. Este ejercicio proporciona información clave sobre patrones de demanda, variaciones de uso y comportamientos que influyen directamente en la eficiencia operativa. Al interpretar estos datos, es posible identificar oportunidades de mejora, reducir costos y orientar decisiones fundamentadas en criterios técnicos y de sostenibilidad.
-        .row.justify-content-center.align-items-center.mb-0
-          .col-lg.d-none.d-lg-block
-            img(src='@/assets/curso/tema1/30.svg')     
-          .col-lg-11
-            p.mb-0 El enfoque de sostenibilidad exige que el análisis de consumo sea sistemático y estructurado, de modo que los datos recolectados permitan realizar diagnósticos precisos y comparables. Para ello, se utilizan herramientas como la factura de energía, los registros de carga, los indicadores de desempeño y los métodos de evaluación del ciclo de vida. Este análisis integral facilita la identificación de ineficiencias, la priorización de intervenciones y la formulación de estrategias que promuevan un uso racional, responsable y eficiente de la energía.
+        .bg55.p-4.mb-0 
+          p.mb-0 El enfoque de sostenibilidad exige que el análisis de consumo sea sistemático y estructurado, de modo que los datos recolectados permitan realizar diagnósticos precisos y comparables. Para ello, se utilizan herramientas como la factura de energía, los registros de carga, los indicadores de desempeño y los métodos de evaluación del ciclo de vida. Este análisis integral facilita la identificación de ineficiencias, la priorización de intervenciones y la formulación de estrategias que promuevan un uso racional, responsable y eficiente de la energía.
 
     .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
       .col-lg-9
@@ -628,7 +635,7 @@
                 .col-lg-2
                   img.img-t.img-a.mtop.rot(src='@/assets/curso/tema1/up.png')
                 .col-lg-10
-                  h5.mb-3.txp a) Sostenibilidad y eficiencia
+                  h5.mb-3.txp Sostenibilidad y eficiencia
               p.mb-0.txp La eficiencia energética es la herramienta táctica (cómo optimizar el uso), mientras que la sostenibilidad es el objetivo estratégico (por qué optimizar el uso). Una empresa es verdaderamente sostenible si su eficiencia se mantiene en el tiempo y reduce su impacto en los pilares ambiental y social.
         .col-lg-5.mb-4.mb-lg-0(data-aos="zoom-in")
           .crd_hover_txt
@@ -640,7 +647,7 @@
                 .col-lg-2
                   img.img-t.img-a.mtop.rot.mb-lg-0(src='@/assets/curso/tema1/up.png')
                 .col-lg-10
-                  h5.mb-3.txp b) Decisiones balanceadas
+                  h5.mb-3.txp Decisiones balanceadas
               p.mb-3.txp Una decisión es sostenible si:
               p.mb-0.txp #[b Es viable] (intersección económico / ambiental): genera rentabilidad a largo plazo.
               p.mb-0.txp #[b Es equitativa] (intersección social / económico): proporciona beneficios justos a los grupos de interés (ejemplo: comunidades locales, empleados).
@@ -669,7 +676,7 @@
                 .col-12.mb-4.my-3
                   img.img-t.img-a(src='@/assets/curso/tema1/37.svg')
               .bg10.p-1.mb-4
-                h4.text-center.text-white.mb-0.ps-2.pe-2 1. Extracción / fabricación
+                h4.text-center.text-white.mb-0.ps-2.pe-2 Extracción / fabricación
               p.mb-0.text-center ¿Cuál es la huella de carbono y el consumo de agua asociados a la fabricación de la tecnología de eficiencia? (ejemplo: paneles solares, baterías).
           .col-lg-4.col-md-6.mb-lg-0.mb-4
             .h-100.bg18.p-4
@@ -677,7 +684,7 @@
                 .col-12.mb-4.my-3
                   img.img-t.img-a(src='@/assets/curso/tema1/38.svg')
               .bg10.p-1.mb-4
-                h4.text-center.text-white.mb-0.ps-2.pe-2 2. Uso
+                h4.text-center.text-white.mb-0.ps-2.pe-2 Uso
               p.mb-0.text-center La fase de consumo donde se aplica la eficiencia, impactando directamente la factura y el CO#[sub 2] de la generación.
           .col-lg-4.col-md-6.mb-lg-0.mb-4
             .h-100.bg18.p-4
@@ -685,7 +692,7 @@
                 .col-12.mb-4.my-3
                   img.img-t.img-a(src='@/assets/curso/tema1/39.svg')
               .bg10.p-1.mb-4
-                h4.text-center.text-white.mb-0.ps-2.pe-2 Fin de ciclo (disposición final)
+                h4.text-center.text-white.mb-0.ps-1.pe-1 Fin de ciclo (disposición final)
               p.mb-0.text-center ¿Cómo se gestionarán los residuos de esa tecnología? Aquí es donde el principio de economía circular es imperativo, buscando la reutilización o el reciclaje de materiales (ejemplo: metales pesados en baterías).
         
     p.mb-0(data-aos="fade-left") Al adoptar esta visión, el aprendiz se prepara para la siguiente sección del componente, donde se evaluarán los impactos en cada una de estas etapas del ciclo, transformando el análisis de consumo en una evaluación de la huella ambiental del proceso.
